@@ -3,11 +3,11 @@
   "components": [
     {
       "name": "thirdparty/FatFs",
-      "version": "0.16",
+      "version": "0.16-patch2",
       "license": "FatFs License",
-      "purl": "pkg:generic/FatFs@0.16",
+      "purl": "pkg:generic/FatFs@0.16-patch2",
       "cpe": "cpe:2.3:a:elm-chan:fatfs:r0.16:*:*:*:*:*:*:*",
-      "description": "Generic FAT Filesystem Module",
+      "description": "Generic FAT Filesystem Module (R0.16 w/patch 2)",
       "paths": [
         "thirdparty/FatFs"
       ]
