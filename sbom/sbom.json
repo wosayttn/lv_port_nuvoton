@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:7e218ee7-a1f5-47e9-be10-8942881747ba",
+  "serialNumber": "urn:uuid:8aa1acae-609c-4b72-9f92-d801e7409d50",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-16T02:04:30Z",
+    "timestamp": "2026-12-16T02:10:29Z",
     "tools": {
       "components": [
         {
@@ -131,13 +131,39 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/lvgl/lvgl@v9.5.0?package-id=lvgl",
+      "bom-ref": "pkg:github/cherry-embedded/CherryUSB@v1.6.1?package-id=thirdparty-CherryUSB",
+      "type": "library",
+      "name": "thirdparty/CherryUSB",
+      "version": "1.6.1",
+      "description": "USB host/device stack for embedded systems",
+      "purl": "pkg:github/cherry-embedded/CherryUSB@v1.6.1",
+      "cpe": "cpe:2.3:a:cherry-embedded:cherryusb:1.6.1:*:*:*:*:*:*:*",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "name": "syft:package:foundBy",
+          "value": "custom-thirdparty-cataloger"
+        },
+        {
+          "name": "syft:location:0:path",
+          "value": "thirdparty/CherryUSB"
+        }
+      ]
+    },
+    {
+      "bom-ref": "pkg:github/lvgl/lvgl@v9.6.0?package-id=lvgl",
       "type": "library",
       "name": "lvgl",
-      "version": "9.5.0",
+      "version": "9.6.0",
       "description": "Light and Versatile Graphics Library for embedded systems",
-      "purl": "pkg:github/lvgl/lvgl@v9.5.0",
-      "cpe": "cpe:2.3:a:lvgl:lvgl:9.5.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/lvgl/lvgl@v9.6.0",
+      "cpe": "cpe:2.3:a:lvgl:lvgl:9.6.0:*:*:*:*:*:*:*",
       "licenses": [
         {
           "license": {

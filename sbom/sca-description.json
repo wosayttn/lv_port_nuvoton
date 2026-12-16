@@ -2,7 +2,7 @@
   "project_name": "lv_port_nuvoton",
   "generated_date": "2026-12-16",
   "supplier": "Nuvoton Technology",
-  "total_components": 21,
+  "total_components": 22,
   "vulnerability_summary": {
     "Critical": 0,
     "High": 3,
@@ -45,10 +45,18 @@
       "vulnerabilities_found": 0
     },
     {
-      "name": "lvgl",
-      "version": "9.5.0",
+      "name": "thirdparty/CherryUSB",
+      "version": "1.6.1",
       "type": "library",
-      "purl": "pkg:github/lvgl/lvgl@v9.5.0",
+      "purl": "pkg:github/cherry-embedded/CherryUSB@v1.6.1",
+      "license": "Apache-2.0",
+      "vulnerabilities_found": 0
+    },
+    {
+      "name": "lvgl",
+      "version": "9.6.0",
+      "type": "library",
+      "purl": "pkg:github/lvgl/lvgl@v9.6.0",
       "license": "MIT",
       "vulnerabilities_found": 0
     },
