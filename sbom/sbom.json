@@ -2,10 +2,10 @@
   "$schema": "http://cyclonedx.org/schema/bom-1.7.schema.json",
   "bomFormat": "CycloneDX",
   "specVersion": "1.7",
-  "serialNumber": "urn:uuid:167d7152-fe22-4d75-a695-851556e0bf5c",
+  "serialNumber": "urn:uuid:7e218ee7-a1f5-47e9-be10-8942881747ba",
   "version": 1,
   "metadata": {
-    "timestamp": "2026-12-15T23:34:50Z",
+    "timestamp": "2026-12-16T02:04:30Z",
     "tools": {
       "components": [
         {
@@ -79,13 +79,13 @@
       ]
     },
     {
-      "bom-ref": "pkg:github/FreeRTOS/FreeRTOS-Kernel@11.3.0?package-id=thirdparty-FreeRTOS",
+      "bom-ref": "pkg:github/FreeRTOS/FreeRTOS-Kernel@11.3.3?package-id=thirdparty-FreeRTOS",
       "type": "library",
       "name": "thirdparty/FreeRTOS",
-      "version": "11.3.0",
+      "version": "11.3.3",
       "description": "Real-time operating system kernel for embedded devices",
-      "purl": "pkg:github/FreeRTOS/FreeRTOS-Kernel@11.3.0",
-      "cpe": "cpe:2.3:o:amazon:freertos:11.3.0:*:*:*:*:*:*:*",
+      "purl": "pkg:github/FreeRTOS/FreeRTOS-Kernel@11.3.3",
+      "cpe": "cpe:2.3:o:amazon:freertos:11.3.3:*:*:*:*:*:*:*",
       "licenses": [
         {
           "license": {
