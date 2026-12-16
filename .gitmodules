@@ -62,7 +62,7 @@
 [submodule "thirdparty/FreeRTOS"]
 	path = thirdparty/FreeRTOS
 	url = https://github.com/FreeRTOS/FreeRTOS-Kernel
-	branch = refs/tags/V11.3.0
+	branch = refs/tags/V11.3.3
 [submodule "lvgl"]
 	path = lvgl
 	url = https://github.com/lvgl/lvgl
