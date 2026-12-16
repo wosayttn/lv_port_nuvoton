@@ -20,6 +20,10 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
 
+      # Fail if a submodule was bumped without updating the SBOM manifest
+      - name: Check SBOM manifest consistency
+        run: python3 tools/check_sbom_manifest.py
+
       # =========================
       # Install tools
       # =========================
